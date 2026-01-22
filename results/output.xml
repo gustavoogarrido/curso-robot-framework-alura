@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-22T19:39:16.840964" rpa="false" schemaversion="5">
+<suite id="s1" name="Curso-Robot-Framework-Alura" source="C:\Users\gusta\OneDrive\Documentos\Github\curso-robot-framework-alura">
+<suite id="s1-s1" name="Primeiro Teste" source="C:\Users\gusta\OneDrive\Documentos\Github\curso-robot-framework-alura\primeiro_teste.robot">
+<test id="s1-s1-t1" name="Abrir navegador e acessar site do organo" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-22T19:39:17.119109" level="INFO">Opening browser 'Chrome' to base url 'localhost:3000'.</msg>
+<arg>url=localhost:3000</arg>
+<arg>browser=Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-22T19:39:17.118670" elapsed="0.749023"/>
+</kw>
+<status status="PASS" start="2026-01-22T19:39:17.115267" elapsed="0.753322"/>
+</test>
+<test id="s1-s1-t2" name="Preencher os campos do formulário" line="8">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-22T19:39:17.913710" level="INFO">Typing text 'Gustavo' into text field 'id:form-nome'.</msg>
+<msg time="2026-01-22T19:39:18.029659" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-01-22T19:39:18.030546" level="FAIL">Element with locator 'id:form-nome' not found.</msg>
+<arg>locator=id:form-nome</arg>
+<arg>text=Gustavo</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2026-01-22T19:39:17.911956" elapsed="0.129437">Element with locator 'id:form-nome' not found.</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>locator=id:form-cargo</arg>
+<arg>text=Desenvolvedor</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-22T19:39:18.041918" elapsed="0.000255"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>locator=id:form-imagem</arg>
+<arg>text=https://picsum.photos/200/300</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-22T19:39:18.042457" elapsed="0.000161"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>locator=class:lista-suspensa</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-22T19:39:18.042975" elapsed="0.000281"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>locator=//option[contains(., 'Programação')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-22T19:39:18.043662" elapsed="0.000290"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>locator=id:form-botao</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-22T19:39:18.044367" elapsed="0.000232"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>locator=class:colaborador</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-22T19:39:18.044938" elapsed="0.000217"/>
+</kw>
+<status status="FAIL" start="2026-01-22T19:39:17.880713" elapsed="0.164876">Element with locator 'id:form-nome' not found.</status>
+</test>
+<status status="FAIL" start="2026-01-22T19:39:16.920583" elapsed="1.140801"/>
+</suite>
+<status status="FAIL" start="2026-01-22T19:39:16.846718" elapsed="1.218967"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Curso-Robot-Framework-Alura" id="s1" pass="1" fail="1" skip="0">Curso-Robot-Framework-Alura</stat>
+<stat name="Primeiro Teste" id="s1-s1" pass="1" fail="1" skip="0">Curso-Robot-Framework-Alura.Primeiro Teste</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

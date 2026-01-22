@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-22T19:48:12.107948" rpa="false" schemaversion="5">
+<suite id="s1" name="Primeiro Teste" source="C:\Users\gusta\OneDrive\Documentos\Github\curso-robot-framework-alura\primeiro_teste.robot">
+<test id="s1-t1" name="Abrir navegador e acessar site do organo" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-22T19:48:12.312670" level="INFO">Opening browser 'Chrome' to base url 'http://localhost:3000/'.</msg>
+<arg>url=http://localhost:3000/</arg>
+<arg>browser=Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-22T19:48:12.312349" elapsed="1.182839"/>
+</kw>
+<status status="PASS" start="2026-01-22T19:48:12.311122" elapsed="1.184724"/>
+</test>
+<test id="s1-t2" name="Preencher os campos do formulário" line="8">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-22T19:48:13.497534" level="INFO">Typing text 'Gustavo' into text field 'id:form-nome'.</msg>
+<arg>locator=id:form-nome</arg>
+<arg>text=Gustavo</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-22T19:48:13.497031" elapsed="0.131651"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-22T19:48:13.629396" level="INFO">Typing text 'Desenvolvedor' into text field 'id:form-cargo'.</msg>
+<arg>locator=id:form-cargo</arg>
+<arg>text=Desenvolvedor</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-22T19:48:13.629075" elapsed="0.090147"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-22T19:48:13.719893" level="INFO">Typing text 'https://picsum.photos/200/300' into text field 'id:form-imagem'.</msg>
+<arg>locator=id:form-imagem</arg>
+<arg>text=https://picsum.photos/200/300</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-22T19:48:13.719622" elapsed="0.112826"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-22T19:48:13.833593" level="INFO">Clicking element 'class:lista-suspensa'.</msg>
+<arg>locator=class:lista-suspensa</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-22T19:48:13.833113" elapsed="0.092607"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-22T19:48:13.926375" level="INFO">Clicking element '//option[contains(., 'Programação')]'.</msg>
+<arg>locator=//option[contains(., 'Programação')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-22T19:48:13.926098" elapsed="0.044224"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-22T19:48:13.971136" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>locator=id:form-botao</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-22T19:48:13.970715" elapsed="0.166252"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-01-22T19:48:14.162396" level="INFO">Element 'class:colaborador' is displayed.</msg>
+<arg>locator=class:colaborador</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-22T19:48:14.137356" elapsed="0.025142"/>
+</kw>
+<status status="PASS" start="2026-01-22T19:48:13.496526" elapsed="0.666314"/>
+</test>
+<status status="PASS" start="2026-01-22T19:48:12.109512" elapsed="2.054124"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Primeiro Teste" id="s1" pass="2" fail="0" skip="0">Primeiro Teste</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
